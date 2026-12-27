@@ -1,0 +1,382 @@
+@charset "UTF-8";
+*{
+    margin: 0px;
+    padding: 0px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.pagina{display: none;}
+.pagina.ativa{display: block;}
+
+body{
+    background-color: black;
+}
+
+button{
+    border: transparent;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+}
+
+header button{
+    background: transparent;
+    padding: 15px;
+    font-size: 20px;
+}
+#log {
+    margin-left: 20px;
+}
+
+#log {
+    height: 100px;
+    width: 100px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nv{
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 500ms;
+}
+.nv:hover{
+    background-color: #6a8e15;
+}
+.nv:active{
+    background-color: #57750f;
+}
+
+#texto, #imagem{
+    height: 90vh;
+}
+
+#texto{
+    background-color: black;
+    background-image: url("fotos/background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+}
+#texto > div{
+    width: 1000px;
+    line-height: 100px;
+    padding: 50px;
+}
+#texto h1{
+    font-size: 80px;
+}
+#texto h1 > span{
+    font-size: 80px;
+}
+#texto > div > button{
+    padding: 15px;
+    font-size: 20px;
+}
+
+#texto > div > h1 > span{
+    color: #c1fc35;
+}
+#talk{
+    background-color: #c1fc35;
+    color: black;
+    border-radius: 20px;
+    border: transparent;
+}
+#work{
+    background-color: transparent;
+}
+#work:hover{
+    background-color: #c1fc35;
+    color: black;
+    border-radius: 20px;
+    transition: 500ms;
+}
+#work:active{
+    background-color: #4f6b10;
+    border-radius: 25px;
+}
+#imagem{
+    background-color: black;
+    width: 50%;
+}
+
+/*Footer*/
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#linhaF{
+    height: 1px;
+    width: 90%;
+}
+#cima{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 0px;
+    width: 100%;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    line-height: 30px;
+}
+#cima img{
+    width: 100px;
+    height: 100px;
+    padding-left: 50px;
+}
+
+#baixo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    line-height: 40px;
+    padding-top: 30px;
+}
+
+#baixo img{
+    width: 50px;
+    height: 50px;
+}
+
+
+
+/*About*/
+#Ab{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#b1{
+    background-image: url("fotos/fundoTriploTrabalho1.1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 90vh;
+    width: 32%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    line-height: 40px;
+}
+#b2{
+    background-image: url("fotos/fundoTriploTrabalho1.2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 90vh;
+    width: 36%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 15px;
+    line-height: 40px;
+}
+#b2 > span{
+    font-size: 50px;
+    font-weight: bolder;
+}
+#b3{
+    background-image: url("fotos/fundoTriploTrabalho1.3.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 90vh;
+    width: 32%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    line-height: 40px;
+}
+
+#Ab p{
+    margin: 100px;
+    background-color: #4a3b326c;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/*Services*/
+#Ser, #Ser2, #Ser3, #Ser4{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+#Ser2{
+    background-color: white;
+}
+#Ser4{
+    background-color: white;
+}
+
+#Ser2 p, #Ser2 h1, #Ser4 p, #Ser4 h1{
+    color: black;
+}
+#Parallax1{
+    background-image: url("fotos/Serv2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#Parallax1 > div{
+    background-color: rgba(0, 0, 0, 0.468);
+    border-radius: 20px;
+}
+
+#Parallax2{
+    width: 520px;
+    height: 520px;
+    background-image: url("fotos/Sev1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 13%;
+    left: 60%;
+    transform: rotate(45deg);
+    border-radius: 50px;
+}
+#Parallax3{
+    background-image: url("fotos/Serv3.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#Parallax3 > div{
+    background-color: rgba(0, 0, 0, 0.468);
+    border-radius: 20px;
+}
+#Parallax4{
+    width: 520px;
+    height: 520px;
+    background-image: url("fotos/Sev1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 13%;
+    left: 60%;
+    transform: rotate(45deg);
+    border-radius: 50px;
+}
+
+.content{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.content div{
+    width: 500px;
+    line-height: 40px;
+    padding-left: 100px;
+}
+
+.content div p{
+    text-align: justify;
+    font-size: 1.2em;
+}
+
+.content div h1{
+    font-size: 100px;
+    line-height: 100px;
+}
+
+
+
+/*Work*/
+#Work{
+    height: 90vh;
+    width: 100%;
+}
+
+#Work aside {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    overflow-x: auto;            
+    gap: 30px;                   
+    padding: 0 5vw;              
+    box-sizing: border-box;      
+    scroll-snap-type: x mandatory; 
+    scrollbar-width: none;
+}
+
+.proj {
+    height: 80vh;
+    width: 90vw;
+    flex-shrink: 0;              
+    scroll-snap-align: center;   
+    border-radius: 20px;
+}
+
+#proj1{
+    background-image: url("fotos/W1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 90vw;
+}
+#proj2{
+    background-image: url("fotos/W2.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 90vw;
+}
+#proj3{
+    background-image: url("fotos/W3.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 90vw;
+}
+
+.WP{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    line-height: 40px;
+    padding-top: 200px;
+}
+.WP h1{
+    font-size: 50px;
+}
+.WP p{
+    font-size: 1.2em;
+}
+
+.WP > div{
+    background-color: rgba(0, 0, 0, 0.356);
+    padding: 20px;
+    border-radius: 20px;
+    display: none;
+}
+
+.WP:hover > div{
+    display: block;
+    transition: 500ms;
+}

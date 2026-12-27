@@ -4,8 +4,183 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <span id="Logo">
+            <a href="index.html"><img src="fotos/Logo.png" alt="Logo.png" id="log"></a>
+        </span>
+        <nav id="hero">
+            <span><button class="nv"><a href="Login.html">Login</a></button></span>
+            <span><button onclick="TrocarTela('About')" class="nv">About</button></span>
+            <span><button onclick="TrocarTela('Services')" class="nv">Services</button></span>
+            <span><button onclick="TrocarTela('Work')" class="nv">Work</button></span>
+            <span>
+                <button>Start a Project ↗</button>
+            </span>
+        </nav>
+    </header>
+    <main>
+        <section class="pagina ativa" id="home">
+            <div id="texto">
+                <div>
+                    <p>CREATIVE DIGITAL STUDIO</p>
+                    <h1>We Build Digital <br> experiences that <br>         <span>moves brand fowards</span>
+                    </h1>
+                    <p>Creative studio focused on design, technology and digital experiences that generate real impact</p>
+                    <button id="talk">Let's talk</button>
+                    <button onclick="TrocarTela('Work')" id="work">watch our work</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="pagina" id="About">
+            <section id="Ab">
+                <div id="b1">
+                    <p>NOVA Studio is a creative digital agency focused on transforming ideas into meaningful digital experiences. We bring together design, technology and strategy to help businesses build a stronger digital presence. Our approach combines creativity with purpose, ensuring that every project is carefully designed to communicate a message, solve a problem and create lasting value</p>
+                </div>
+                <div id="b2">
+                    <span>About Us!</span>
+                        <p>We believe great digital experiences go beyond aesthetics. They should be intuitive, engaging and capable of connecting brands with their audiences. From the first concept to the final implementation, we focus on every detail, creating solutions that balance visual identity, functionality and performance while maintaining a consistent and memorable experience across different devices</p>
+                </div>
+                <div id="b3">
+                        <p>Our team works across multiple creative disciplines, bringing together different perspectives to develop unique solutions for modern brands. Whether building a website from scratch, developing a visual identity or creating an interactive digital experience, we approach every challenge with curiosity, precision and a commitment to delivering work that moves businesses forward.</p>
+                </div>
+            </section>
+        </section>
+        <section class="pagina" id="Work">
+            <aside>
+                <div class="proj" id="proj1" tabindex="0">
+                        <span class="WP" tabindex="0">
+                            <div tabindex="0">
+                                <h1>AURA Architecture</h1>
+                                <p>
+                                    A refined digital portfolio designed for a contemporary architecture studio. The project combines minimalist layouts, architectural photography and intuitive navigation to showcase spaces with elegance and clarity.
+                                </p>
+                            </div>
+                        </span>
+                </div>
+                <div class="proj" id="proj2">
+                    <span class="WP">
+                        <div>
+                            <h1>VERTEX</h1>
+                            <p>
+                                A complete visual identity for a modern technology brand, featuring a distinctive logo, bold typography and a cohesive design system that communicates innovation, precision and confidence.
+                            </p>
+                        </div>
+                    </span>
+                </div>
+                <div class="proj" id="proj3">
+                    <span class="WP">
+                        <div>
+                            <h1>PULSE Experience</h1>
+                            <p>
+                                An immersive digital experience combining motion, abstract 3D visuals and interactive storytelling to create an engaging journey through the intersection of art and technology.
+                            </p>
+                        </div>
+                    </span>
+                </div>
+            </aside>
+        </section>
+        <section class="pagina" id="Services">
+            <section id="Ser">
+                <aside class="content" id="Parallax1">
+                    <div>
+                        <h1>Web Design</h1>
+                        <p>
+                            We design visually compelling and intuitive digital interfaces that communicate your brand's identity. Every layout is carefully crafted to deliver an engaging user experience while maintaining clarity, consistency and accessibility.
+                        </p>
+                    </div>
+                </aside>
+            </section>
+            <section id="Ser2">
+                <aside class="content">
+                    <div>
+                        <h1>
+                            Web Development
+                        </h1>
+                        <p>
+                            We transform designs into functional, responsive and high-performance websites. Using modern technologies and clean code, we build digital solutions that work seamlessly across devices and provide a reliable experience.
+                        </p>
+                    </div>
+                </aside>
+                <section id="Parallax2"></section>
+            </section>
+            <section id="Ser3">
+                <aside class="content" id="Parallax3">
+                    <div>
+                        <h1>Branding & Identity</h1>
+                        <p>
+                            We create distinctive visual identities that give brands a recognisable personality. From logos and typography to colour systems and brand guidelines, we develop cohesive identities that communicate purpose and build recognition
+                        </p>
+                    </div>
+                </aside>
+            </section>
+            <section id="Ser4">
+                <aside class="content">
+                    <div>
+                        <h1>Digital Experiences</h1>
+                        <p>
+                            We create immersive and interactive digital experiences that capture attention and encourage exploration. Combining motion, technology and creative storytelling, we transform ordinary interactions into memorable experiences.
+                        </p>
+                    </div>
+                </aside>
+                <section id="Parallax4"></section>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <div id="cima">
+            <img src="fotos/Logo.png" alt="Logo/png">
+            <span>
+                <h2>Contact Us</h2>
+                Email: hello@novastudio.example <br>
+                Phone: +258 XX XXX XXXX <br>
+                Location: Maputo, Mozambique <br>
+            </span>
+            <span>
+                <h2>Quick Links</h2>
+                Home <br>
+                About Us <br>
+                Services <br>
+                Our Work <br>
+                Contact <br>
+            </span>
+            <span>
+                <h2>Our Services</h2>
+                Web Design <br>
+                Web Development <br>
+                Branding & Identity <br>
+                Digital Experiences <br>
+            </span>
+            <span></span>
+        </div>
+        <hr id="linhaF">
+        <div id="baixo">
+            <h2>Follow Us!</h2>
+            <span>
+                <img src="fotos/facebook.png" alt="facebook">
+                <img src="fotos/behance.png" alt="behance">
+                <img src="fotos/insta.png" alt="insta">
+                <img src="fotos/link.png" alt="link">
+            </span>
+            <span>Copyright: © 2026 NOVA Studio. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script>
+    function TrocarTela(nomeDaSecao) {
+        // 1. Procura todas as secções e remove a palavra "ativa"
+        document.querySelectorAll('.pagina').forEach(function(tela) {
+        tela.classList.remove('ativa');
+        });
+
+        // 2. Adiciona a palavra "ativa" só na secção clicada
+        document.getElementById(nomeDaSecao).classList.add('ativa');
+    }
+    </script>
     
 </body>
 </html>
